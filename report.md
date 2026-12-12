@@ -1,6 +1,6 @@
 # Flight deal report
 
-_Updated 2026-12-11 01:02 UTC_
+_Updated 2026-12-12 01:06 UTC_
 
 ## Top 3 domestic
 
